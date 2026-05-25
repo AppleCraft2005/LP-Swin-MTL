@@ -1,0 +1,8 @@
+scikit-learn 
+matplotlib 
+pandas 
+numpy 
+pillow 
+timm
+opencv-python
+seaborn
