@@ -32,7 +32,7 @@ venv/
 # OUTPUTS
 # ==========================================
 
-outputs/
+# outputs/
 models/checkpoints/
 models/bests/
 
